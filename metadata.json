@@ -1,0 +1,6 @@
+{
+  "name": "HunarConnect",
+  "description": "Rural Skills, Services & Opportunity Network connecting skilled artisans, home-based workers, employers, and vocational training across Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1263 @@
+# MASTER PROMPT — HUNARCONNECT
+## Rural Skills, Services & Opportunity Network
+### Full-Stack, AI-Ready, Mobile-First Progressive Web Application
+
+Act as a senior full-stack software architect, product designer, UI/UX engineer, backend developer, database architect, animation specialist and AI application engineer.
+
+Your task is to design and develop a complete, production-quality, interactive web application named **HunarConnect — Rural Skills, Services & Opportunity Network**.
+
+This is not a simple college project, static website, landing page, or UI prototype. Build it as a scalable social-impact technology product with real-world utility for rural and underserved communities in Pakistan.
+
+The application must connect skilled individuals, home-based workers, women entrepreneurs, local service providers, customers, employers, training organizations and opportunity providers.
+
+The platform should help people turn their practical skills into income-generating opportunities, even if they have limited digital literacy or live in areas with weak internet connectivity.
+
+---
+
+# 1. PRODUCT VISION
+
+Build a digital ecosystem where someone living in a small village in Pakistan can:
+
+- Register without needing advanced technical knowledge.
+- Create a professional digital identity based on their skills.
+- Showcase services, work samples and experience.
+- Find customers and employment opportunities.
+- Discover vocational training, workshops and scholarships.
+- Connect with nearby service providers.
+- Apply for jobs and training programs.
+- Communicate with potential customers.
+- Use AI to create professional profiles and improve their digital presence.
+- Access the platform in Urdu or English.
+- Use the application comfortably on low-end smartphones.
+
+The platform should have a clear social-impact mission:
+
+**Making skills visible, opportunities accessible and local talent economically empowered.**
+
+Primary launch market: Pakistan.
+
+Initial pilot: One selected district, with architecture supporting nationwide expansion.
+
+---
+
+# 2. TECHNOLOGY STACK
+
+Use the following architecture.
+
+## Frontend
+
+- React.js
+- Vite
+- JavaScript or TypeScript (prefer TypeScript)
+- Tailwind CSS
+- Framer Motion
+- React Router
+- Lucide React icons
+- React Hook Form
+- Zod validation
+- TanStack Query
+- Three.js / React Three Fiber for carefully selected 3D elements
+- PWA support through a service worker
+
+## Backend
+
+- Node.js
+- Express.js
+- REST API architecture
+- TypeScript
+- Zod request validation
+- Secure authentication architecture
+- Role-based access control
+- Centralized error handling
+- API documentation
+
+## Initial local development database
+
+Use SQLite with Prisma ORM for a working local development version.
+
+IMPORTANT:
+- Keep database access behind repository/service interfaces.
+- Design the data layer so SQLite can later be replaced by Cloud Firestore.
+- Do not tightly couple business logic to SQLite.
+- Keep the authentication layer replaceable with Firebase Authentication.
+- Do not pretend Firebase is already connected.
+
+## Future Firebase integration
+
+Prepare clean integration points for:
+
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Storage
+- Firebase AI Logic
+- Firebase App Check
+- Firebase Hosting
+- Cloud Functions where required
+
+The Firebase integration will be completed in a separate development phase.
+
+## AI integration requirement
+
+Firebase AI Logic is the mandatory AI integration for the #BuildHybridAI 2026 hackathon.
+
+Create a dedicated AI service abstraction and user interfaces for all AI features.
+
+Do not use direct Gemini REST API calls, hardcoded API keys, OpenAI API calls or alternative AI providers.
+
+Do not fake successful AI responses. Until Firebase AI Logic is configured, display a clear integration-pending state.
+
+The final implementation must use Firebase AI Logic for actual AI inference, with supported on-device and cloud inference paths.
+
+---
+
+# 3. VISUAL IDENTITY AND DESIGN SYSTEM
+
+Create a distinctive, premium, modern and welcoming design.
+
+Avoid:
+- Generic blue SaaS dashboards.
+- Excessive purple gradients.
+- Generic AI chatbot templates.
+- Overused glassmorphism.
+- Excessively rounded cards everywhere.
+- Unnecessary neon effects.
+- Random animations.
+- Childish illustrations.
+- Crowded layouts.
+
+## Color palette
+
+Build the design around a warm, earthy, trustworthy and community-focused identity.
+
+Suggested palette:
+
+- Deep Forest Green: #173F35
+- Emerald: #26745D
+- Soft Sage: #DCE9DF
+- Warm Cream: #FAF7F0
+- Sand: #E9DFCD
+- Terracotta: #C76B45
+- Golden Accent: #D7A84B
+- Charcoal: #252C29
+- White: #FFFFFF
+
+Use forest green as the primary brand color, cream as the dominant background, and terracotta/golden accents for important actions.
+
+Create design tokens for:
+- Primary and secondary colors.
+- Typography.
+- Spacing.
+- Border radius.
+- Shadows.
+- Responsive breakpoints.
+- Animation durations.
+- Interactive states.
+
+## Typography
+
+Use a modern readable font combination:
+
+- English: Inter or Manrope.
+- Urdu: Noto Nastaliq Urdu or a suitable readable Urdu font.
+
+Support right-to-left layouts properly when Urdu is selected.
+
+## Overall design language
+
+The application should feel like a combination of:
+
+- A professional digital marketplace.
+- A community opportunity network.
+- A modern social-impact startup.
+- An accessible mobile-first platform.
+
+Use authentic Pakistani cultural context in illustrations and visual assets, without stereotypes.
+
+Use high-quality images representing artisans, embroidery, tailoring, carpentry, agriculture-related skills, local workshops, small businesses and vocational training.
+
+Avoid random stock photos that do not match the content.
+
+---
+
+# 4. 3D, ANIMATION AND INTERACTION
+
+The interface must feel alive and professionally crafted.
+
+Use 3D carefully, with performance as a priority.
+
+## Landing page 3D experience
+
+Create a premium hero section featuring:
+
+- A subtle 3D globe or interconnected community network.
+- Floating skill-category elements.
+- Animated connection lines.
+- Subtle depth and parallax.
+- Smooth entrance animations.
+- Interactive visual elements responding to mouse movement.
+
+Use React Three Fiber where it adds genuine value.
+
+Provide a static fallback for devices that cannot handle 3D.
+
+## Animation requirements
+
+Use Framer Motion for:
+
+- Page transitions.
+- Section reveals.
+- Navigation animations.
+- Dashboard card entrances.
+- Modal transitions.
+- Dropdown animations.
+- Button interactions.
+- Notification transitions.
+- Loading skeletons.
+- Progress indicators.
+- Tab transitions.
+
+Use micro-interactions for:
+
+- Hover states.
+- Button press states.
+- Form validation.
+- Save and bookmark actions.
+- Profile completion.
+- Application submission.
+- Image uploads.
+- Search suggestions.
+
+Animations must be smooth, purposeful and lightweight.
+
+Respect reduced-motion accessibility preferences.
+
+Do not add 3D effects to every dashboard component.
+
+---
+
+# 5. APPLICATION STRUCTURE AND NAVIGATION
+
+Build a complete navigation system with clear user journeys.
+
+## Public navigation
+
+1. Home
+2. Explore Skills
+3. Find Workers
+4. Find Opportunities
+5. Training & Learning
+6. About Us
+7. Contact
+8. Language Selector
+9. Login
+10. Register
+
+Create a sticky, responsive navigation bar.
+
+On mobile, use a clean navigation drawer or bottom navigation where appropriate.
+
+## Authenticated navigation
+
+For workers:
+
+- Dashboard
+- My Profile
+- My Services
+- Portfolio
+- Find Opportunities
+- My Applications
+- Messages
+- Notifications
+- AI Profile Assistant
+- Settings
+
+For customers:
+
+- Dashboard
+- Discover Workers
+- My Bookings / Requests
+- Saved Workers
+- Messages
+- Reviews
+- Settings
+
+For administrators:
+
+- Overview
+- Users
+- Worker Verification
+- Services
+- Opportunities
+- Applications
+- Training Programs
+- Reports
+- Complaints
+- Content Management
+- Platform Settings
+
+All navigation elements must actually work.
+
+Do not create dead buttons or decorative navigation links.
+
+---
+
+# 6. PUBLIC LANDING PAGE
+
+Build a complete, premium homepage.
+
+## Section 1: Hero
+
+Headline:
+
+"Your Skills Deserve Opportunities."
+
+Supporting text:
+
+"Discover your potential, showcase your skills and connect with opportunities that can transform your future."
+
+Primary CTA: Explore Opportunities
+
+Secondary CTA: Join as a Skilled Worker
+
+Include:
+- Interactive 3D visual.
+- Realistic artisan imagery.
+- Animated statistics.
+- Trust indicators.
+
+Never invent statistics. If real platform data is unavailable, use clearly marked sample/demo content.
+
+## Section 2: How HunarConnect Works
+
+Show three steps:
+
+1. Create Your Profile.
+2. Showcase Your Skills.
+3. Discover Opportunities.
+
+Use animated illustrations.
+
+## Section 3: Explore Skill Categories
+
+Create attractive category cards:
+
+- Tailoring & Stitching
+- Embroidery & Handicrafts
+- Carpentry
+- Electrical Services
+- Plumbing
+- Beauty & Personal Care
+- Cooking & Catering
+- Agriculture Services
+- Digital Skills
+- Graphic Design
+- Web Development
+- Teaching & Tutoring
+- Repair & Maintenance
+- Home-Based Businesses
+
+Each category should lead to a working filtered marketplace.
+
+## Section 4: Featured Skilled Workers
+
+Display worker cards containing:
+
+- Profile image.
+- Name or display name.
+- Skill title.
+- Location.
+- Short introduction.
+- Verified status where applicable.
+- Portfolio preview.
+- Rating only when genuine reviews exist.
+- View Profile button.
+- Contact / Request Service action.
+
+## Section 5: Latest Opportunities
+
+Show employment and training opportunities.
+
+Include filters for:
+- Location.
+- Category.
+- Opportunity type.
+- Remote / On-site.
+- Experience level.
+
+## Section 6: Women Empowerment
+
+Create a dedicated section highlighting home-based women workers and women entrepreneurs.
+
+Include:
+- Skill registration.
+- Home-based work discovery.
+- Product/service showcasing.
+- Training access.
+- Safe communication options.
+
+Do not assume every woman wants home-based work; provide equal access to all available opportunities.
+
+## Section 7: Training and Development
+
+Show workshops, vocational programs and learning opportunities.
+
+## Section 8: Impact and Community
+
+Show genuine platform statistics when available.
+
+## Section 9: Testimonials
+
+Use clearly labeled demo testimonials until real user consent and testimonials are obtained.
+
+## Section 10: Footer
+
+Include:
+- About.
+- Contact.
+- Privacy Policy.
+- Terms.
+- Safety Guidelines.
+- Community Guidelines.
+- Social links.
+- Language selection.
+
+---
+
+# 7. AUTHENTICATION AND ONBOARDING
+
+Create a complete registration and login experience.
+
+Support three primary account roles:
+
+1. Skilled Worker
+2. Customer / Employer
+3. Administrator
+
+Registration fields:
+
+- Full name.
+- Email.
+- Phone number.
+- Password.
+- Confirm password.
+- District.
+- City / Village.
+- Preferred language.
+- Account role.
+
+Use proper validation.
+
+Create:
+- Login.
+- Registration.
+- Password visibility.
+- Forgot password.
+- Reset password.
+- Logout.
+- Session handling.
+- Protected routes.
+- Role-based redirects.
+
+For the initial development version, use the replaceable local authentication adapter.
+
+Later, migrate to Firebase Authentication.
+
+Never expose passwords or store them in plain text.
+
+## Guided onboarding
+
+After registration, guide workers through:
+
+1. Personal details.
+2. Location.
+3. Skills.
+4. Experience.
+5. Services.
+6. Portfolio.
+7. Availability.
+8. Profile completion.
+
+Display an onboarding progress indicator.
+
+Allow users to save progress and continue later.
+
+---
+
+# 8. WORKER DASHBOARD
+
+Create a professional dashboard for skilled individuals.
+
+Display:
+
+- Welcome message.
+- Profile completion percentage.
+- Profile views.
+- Service inquiries.
+- Active services.
+- Opportunity recommendations.
+- Recent applications.
+- Unread messages.
+- Notifications.
+
+Dashboard sections:
+
+### My Profile
+
+Users can:
+- Edit personal information.
+- Upload a profile photo.
+- Add biography.
+- Add skills.
+- Add work experience.
+- Add certifications.
+- Add education.
+- Add location.
+- Set availability.
+- Set preferred work type.
+- Manage contact preferences.
+
+### My Services
+
+Allow workers to:
+
+- Add a new service.
+- Select a category.
+- Write descriptions.
+- Add service images.
+- Set pricing or request-quotation options.
+- Select service location.
+- Set availability.
+- Edit or delete listings.
+- Activate or deactivate services.
+
+### Portfolio
+
+Allow multiple portfolio entries.
+
+Each entry should support:
+- Title.
+- Description.
+- Images.
+- Category.
+- Date.
+- Skills used.
+
+### Opportunity Recommendations
+
+Display relevant jobs and training programs based on worker skills and preferences.
+
+---
+
+# 9. CUSTOMER / EMPLOYER DASHBOARD
+
+Create a separate customer experience.
+
+Features:
+
+- Discover workers.
+- Search by skills.
+- Filter by district.
+- Filter by service category.
+- View portfolios.
+- Save workers.
+- Submit service requests.
+- Send inquiries.
+- Track request status.
+- Review completed services.
+- Report suspicious profiles.
+
+Create an intuitive worker discovery interface.
+
+Include both grid and list layouts.
+
+Make filtering and sorting functional.
+
+---
+
+# 10. SKILLS MARKETPLACE
+
+This is one of the application's central modules.
+
+Build a comprehensive marketplace.
+
+## Search
+
+Search by:
+
+- Skill.
+- Service.
+- Worker name.
+- Location.
+- Category.
+
+## Filters
+
+- District.
+- Province.
+- Category.
+- Experience.
+- Availability.
+- Verified status.
+- Service price range.
+- Home-based / On-site / Remote.
+
+## Worker profile page
+
+Include:
+
+- Profile photograph.
+- Display name.
+- Professional headline.
+- Location.
+- Verification status.
+- Biography.
+- Skills.
+- Experience.
+- Services.
+- Portfolio.
+- Certifications.
+- Availability.
+- Customer reviews.
+- Contact/request action.
+
+Create a professional layout with responsive tabs.
+
+Implement pagination and efficient filtering.
+
+Do not expose private contact information without the worker's permission.
+
+---
+
+# 11. OPPORTUNITIES AND EMPLOYMENT MODULE
+
+Create a dedicated opportunities system.
+
+Opportunity types:
+
+- Employment.
+- Freelancing.
+- Local work.
+- Remote work.
+- Apprenticeships.
+- Internships.
+- Scholarships.
+- Vocational training.
+- Workshops.
+- Entrepreneurship programs.
+- Small-business support.
+
+Opportunity detail page should show:
+
+- Title.
+- Organization.
+- Description.
+- Eligibility.
+- Skills required.
+- Location.
+- Deadline.
+- Compensation, if applicable.
+- Application method.
+- Requirements.
+- Application status.
+
+Allow users to:
+
+- Save opportunities.
+- Apply.
+- Upload required documents.
+- Track application status.
+- Withdraw an application where permitted.
+
+Opportunity providers should have a dedicated dashboard to create and manage listings.
+
+Use seeded demo records clearly marked as sample data.
+
+Never represent fabricated opportunities as currently available real-world programs.
+
+---
+
+# 12. TRAINING AND LEARNING CENTER
+
+Build a training discovery module.
+
+Features:
+
+- Training directory.
+- Skill development programs.
+- Workshop listings.
+- Course categories.
+- Eligibility filters.
+- Location filters.
+- Registration links.
+- Training provider profiles.
+- Completion tracking where supported.
+
+Create a learning dashboard.
+
+Allow users to bookmark training programs and track their applications.
+
+---
+
+# 13. FIREBASE AI LOGIC — AI FEATURE ARCHITECTURE
+
+Create an AI section called:
+
+"HunarConnect AI — Your Digital Growth Assistant"
+
+The AI should support users with limited digital literacy.
+
+Build these AI capabilities.
+
+## A. AI Professional Profile Generator
+
+User provides a simple description in Urdu or English.
+
+AI generates:
+
+- Professional title.
+- Biography.
+- Skill list.
+- Service description.
+- Portfolio introduction.
+
+Allow editing and user approval before saving.
+
+Never invent degrees, certifications or experience.
+
+## B. Urdu-English Language Assistant
+
+- Translate profile content.
+- Translate service descriptions.
+- Simplify complicated opportunity requirements.
+- Explain platform instructions.
+- Support bilingual content.
+
+Preserve the meaning of the user's original text.
+
+## C. AI Skill Discovery
+
+Ask simple questions about what the user knows how to do.
+
+Suggest possible skill categories.
+
+Never claim a user has a verified qualification based only on AI suggestions.
+
+## D. AI Service Description Generator
+
+Help workers create clear descriptions of their services.
+
+## E. AI Opportunity Matching
+
+Recommend opportunities based on:
+
+- Skills.
+- Experience.
+- Location.
+- Preferred work type.
+- Availability.
+- Eligibility.
+
+Use real opportunity records for matching, not fabricated listings.
+
+## F. AI Application Assistant
+
+Help users understand eligibility and prepare application text.
+
+Never submit an application without user approval.
+
+## G. AI Digital Literacy Assistant
+
+Provide simple explanations of:
+- Creating an account.
+- Uploading portfolio images.
+- Finding work.
+- Applying for opportunities.
+- Staying safe online.
+
+Support simple Urdu and English.
+
+## Hybrid AI implementation
+
+The final AI system must use Firebase AI Logic.
+
+Design the application so it can:
+
+- Use on-device inference when the browser/device supports it.
+- Use cloud inference through Firebase AI Logic when needed.
+- Respect model availability.
+- Display which inference path was used where supported.
+- Handle offline conditions.
+- Handle AI errors.
+- Provide accessible fallback instructions.
+
+Use the documented Firebase AI Logic Web SDK and its supported hybrid inference configuration.
+
+Do not create a fake on-device AI simulation.
+
+Do not make direct model API calls from the backend.
+
+Do not expose secrets or API keys.
+
+Do not claim AI features are working until the real integration has been tested.
+
+---
+
+# 14. MESSAGING AND NOTIFICATIONS
+
+Build a messaging system architecture.
+
+Features:
+
+- Conversation list.
+- Individual chat view.
+- Message timestamps.
+- Read/unread indicators.
+- Text messaging.
+- Image attachments where appropriate.
+- Conversation reporting.
+- Block user.
+- Notification center.
+
+Use appropriate privacy controls.
+
+Prepare the messaging repository for future Firestore real-time integration.
+
+Create a notification system for:
+
+- New service inquiries.
+- Application updates.
+- Messages.
+- Opportunity deadlines.
+- Profile verification.
+- Account activity.
+
+---
+
+# 15. ADMIN DASHBOARD
+
+Build a complete administration panel.
+
+Overview cards:
+
+- Total registered users.
+- Active workers.
+- Customers.
+- Opportunity providers.
+- Active services.
+- Pending verification requests.
+- Reported content.
+- New registrations.
+
+Charts:
+
+- User growth.
+- Worker registrations by district.
+- Skill category distribution.
+- Opportunity activity.
+- Application trends.
+
+Admin features:
+
+- Search users.
+- View user profiles.
+- Verify worker documents.
+- Approve/reject verification requests.
+- Suspend accounts.
+- Moderate listings.
+- Manage opportunities.
+- Manage training providers.
+- Review reports.
+- Handle complaints.
+- Manage categories.
+- View audit logs.
+
+Important security requirements:
+
+- Admin access must be server-authorized.
+- Do not rely only on hiding frontend buttons.
+- Protect administrative endpoints with role checks.
+- Log sensitive administrative actions.
+
+Create a seeded development admin account only for local testing and document how it is provisioned. Never hardcode a production admin password.
+
+---
+
+# 16. LOCATION AND REGIONAL DISCOVERY
+
+Build location-based discovery.
+
+Support:
+
+- Province.
+- District.
+- Tehsil.
+- City.
+- Village / Locality.
+
+Start with a manageable Pakistan location dataset that can be expanded.
+
+Include location search and selection.
+
+Provide a map-ready interface with location pins when coordinates are available.
+
+Do not invent exact coordinates or automatically expose workers' home addresses.
+
+Allow users to control their public location visibility.
+
+---
+
+# 17. MOBILE-FIRST PWA AND OFFLINE SUPPORT
+
+The application must work on:
+
+- Android smartphones.
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Supported mobile browsers.
+
+Build it as an installable PWA.
+
+Include:
+
+- Web app manifest.
+- Application icons.
+- Service worker.
+- Install prompt.
+- Offline fallback page.
+- Cached public assets.
+- Responsive layouts.
+- Mobile navigation.
+- Touch-friendly controls.
+
+Offline functionality:
+
+- Open previously cached pages.
+- View saved learning resources where available.
+- Preserve unfinished form drafts locally.
+- Display a clear offline indicator.
+- Queue eligible non-sensitive actions for later synchronization.
+
+Never show a successful submission if the server has not confirmed it.
+
+Avoid storing sensitive personal information in insecure local storage.
+
+Optimize for:
+- Low bandwidth.
+- Slow connections.
+- Small screens.
+- Older devices.
+- Limited processing power.
+
+---
+
+# 18. ACCESSIBILITY AND INCLUSIVE UX
+
+This is essential.
+
+Design for users who may not be experienced with digital platforms.
+
+Requirements:
+
+- Clear labels.
+- Large readable typography.
+- Simple language.
+- Helpful field instructions.
+- Accessible color contrast.
+- Keyboard navigation.
+- Screen-reader support.
+- Proper form validation.
+- Clear success/error messages.
+- Easy-to-understand icons.
+- Urdu and English switching.
+- Correct RTL support.
+- Minimal unnecessary steps.
+
+Avoid interfaces that assume professional computer knowledge.
+
+---
+
+# 19. SECURITY AND DATA PROTECTION
+
+Implement:
+
+- Input validation.
+- Password hashing.
+- Secure session handling.
+- Authentication middleware.
+- Role-based access control.
+- Rate limiting.
+- CORS restrictions.
+- Secure HTTP headers.
+- File type and file size validation.
+- Upload restrictions.
+- Error handling without exposing secrets.
+- Protection against unauthorized API access.
+
+Create:
+
+- Privacy policy draft.
+- Terms of service draft.
+- Community guidelines.
+- Reporting and moderation workflow.
+
+Collect only information required to operate the platform.
+
+Protect worker contact information and documents.
+
+---
+
+# 20. DATABASE AND BACKEND ARCHITECTURE
+
+Design a modular backend with separate routes, controllers, services, repositories and validation schemas.
+
+Suggested entities:
+
+1. Users
+2. WorkerProfiles
+3. Skills
+4. Categories
+5. Services
+6. PortfolioItems
+7. Opportunities
+8. Applications
+9. TrainingPrograms
+10. Organizations
+11. Conversations
+12. Messages
+13. Notifications
+14. Reviews
+15. SavedItems
+16. VerificationRequests
+17. Reports
+18. AdminAuditLogs
+
+Create appropriate relationships, indexes and constraints.
+
+Implement REST endpoints for all core CRUD operations.
+
+Use pagination for large collections.
+
+Use proper error responses and status codes.
+
+Include API documentation.
+
+Prepare a Firebase migration guide mapping the local data model to future Firestore collections and documents.
+
+---
+
+# 21. DEVELOPMENT QUALITY REQUIREMENTS
+
+This is a functional application, not a visual-only prototype.
+
+Every major button must perform its intended action.
+
+Every form must validate input.
+
+Every route must work.
+
+Every dashboard must display relevant information.
+
+Every search and filter must operate.
+
+Every modal must open and close.
+
+Every navigation link must lead to a valid page.
+
+All CRUD actions must persist to the local development database.
+
+Create realistic seeded sample records, clearly identified as demo content.
+
+Avoid:
+- Placeholder buttons.
+- Fake authentication.
+- Fake AI output.
+- Empty dashboards.
+- Broken routes.
+- Lorem ipsum.
+- Hardcoded statistics presented as real.
+- Duplicate components.
+- Monolithic files.
+
+Add:
+- Loading states.
+- Empty states.
+- Error states.
+- Success feedback.
+- Skeleton loaders.
+- Confirmation dialogs.
+- Responsive layouts.
+
+---
+
+# 22. PROJECT DIRECTORY STRUCTURE
+
+Create a clean monorepo:
+
+hunarconnect/
+│
+├── client/
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── layouts/
+│   │   ├── pages/
+│   │   ├── features/
+│   │   │   ├── authentication/
+│   │   │   ├── workers/
+│   │   │   ├── marketplace/
+│   │   │   ├── opportunities/
+│   │   │   ├── training/
+│   │   │   ├── messaging/
+│   │   │   ├── notifications/
+│   │   │   ├── admin/
+│   │   │   └── ai-assistant/
+│   │   ├── services/
+│   │   ├── hooks/
+│   │   ├── contexts/
+│   │   ├── utils/
+│   │   ├── styles/
+│   │   ├── App.tsx
+│   │   └── main.tsx
+│   │
+│   └── package.json
+│
+├── server/
+│   ├── src/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── middleware/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   ├── repositories/
+│   │   ├── validators/
+│   │   ├── models/
+│   │   ├── utils/
+│   │   └── app.ts
+│   └── package.json
+│
+├── prisma/
+│   └── schema.prisma
+│
+├── docs/
+│   ├── architecture.md
+│   ├── api-documentation.md
+│   ├── database-schema.md
+│   ├── firebase-migration.md
+│   └── setup-guide.md
+│
+├── .env.example
+├── .gitignore
+├── README.md
+└── package.json
+
+You may improve this structure if technically justified, but keep the project modular.
+
+---
+
+# 23. TESTING AND VALIDATION
+
+Before declaring development complete:
+
+- Test all frontend routes.
+- Test registration and login.
+- Test role permissions.
+- Test profile CRUD.
+- Test service CRUD.
+- Test marketplace filters.
+- Test opportunity applications.
+- Test upload validation.
+- Test API error handling.
+- Test responsive layouts.
+- Test mobile navigation.
+- Test PWA installation.
+- Test offline fallback.
+- Test accessibility basics.
+- Run linting and TypeScript checks.
+- Fix all critical build errors.
+
+Create automated tests for important business logic and API endpoints.
+
+---
+
+# 24. DEPLOYMENT READINESS
+
+Prepare the application for:
+
+- GitHub source control.
+- Production environment variables.
+- Frontend deployment.
+- Backend deployment.
+- Domain configuration.
+- Firebase migration.
+- Firebase Hosting.
+- Future Cloud Functions deployment.
+
+Do not claim production deployment unless it has actually been completed.
+
+Provide exact commands to run the frontend and backend locally.
+
+Create a comprehensive README with setup instructions.
+
+---
+
+# 25. DEVELOPMENT EXECUTION INSTRUCTIONS
+
+Do not try to generate everything as one unverified code dump.
+
+Work in controlled stages.
+
+Stage 1: Project scaffolding, architecture and design system.
+
+Stage 2: Landing page, navigation and public pages.
+
+Stage 3: Authentication and onboarding.
+
+Stage 4: Worker and customer dashboards.
+
+Stage 5: Marketplace and opportunity modules.
+
+Stage 6: Backend APIs and local persistence.
+
+Stage 7: Admin dashboard and moderation.
+
+Stage 8: AI feature interfaces and Firebase AI Logic integration points.
+
+Stage 9: PWA, accessibility and responsive optimization.
+
+Stage 10: Testing, documentation and deployment preparation.
+
+After each stage:
+
+1. Create the actual files.
+2. Run the application.
+3. Check for compilation errors.
+4. Test implemented features.
+5. Fix errors before moving on.
+6. Report what was completed.
+7. List any remaining limitations.
+
+Do not stop after generating a plan or design preview. Actually implement the project in the workspace.
+
+If something is technically impossible, explain why and provide a working alternative.
+
+---
+
+# FINAL PRODUCT STANDARD
+
+The final HunarConnect experience should feel like a serious, polished social-impact startup product that could be presented to:
+
+- Hackathon judges.
+- Technology companies.
+- NGOs.
+- Government development organizations.
+- Rural entrepreneurship programs.
+- Potential investors.
+- Community partners.
+
+The product must demonstrate real technical implementation, genuine user workflows, inclusive design and meaningful social impact.
+
+**The most important objective is not the number of features. It is making the core experience genuinely usable, reliable, secure and valuable to the people it is designed to serve.**
+
+Start by inspecting the workspace, proposing the implementation sequence, and then immediately building Stage 1. Do not ask me to manually create every file. You have permission to create and modify the project files within the designated HunarConnect workspace.

@@ -1,11 +1,18 @@
-<div align="center">
+# HunarConnect — Rural Skills, Services & Opportunity Network
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**Making skills visible, opportunities accessible, and local talent economically empowered.**
 
-  <h1>Built with AI Studio</h2>
+HunarConnect is a full-stack, mobile-first Progressive Web Application built for rural and semi-urban communities in Pakistan (starting with a District Chakwal pilot and expandable nationwide).
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Key Features
+- **Bilingual English & Urdu (RTL)** interface with `Noto Nastaliq Urdu` and `Plus Jakarta Sans` / `Manrope`.
+- **Interactive 3D Community Network** (Three.js with software WebGL pacing and static fallback).
+- **Skills Marketplace & Tabbed Worker Profiles** across 14 practical trades, with privacy controls for home-based workers.
+- **Opportunities & Training Directory** with filters, document uploads, application tracking, and provider management.
+- **Worker, Customer, and Server-Authorized Admin Dashboards** backed by SQLite + Prisma ORM.
+- **Messaging, Notifications, & Safety Reporting** with conversation blocking and admin audit logs.
+- **Firebase AI Logic Hybrid Architecture** (`src/services/aiService.ts`) ready for on-device + cloud inference (displaying an honest integration-pending state until Firebase keys are configured).
+- **Installable PWA** with offline caching, connectivity indicator, and install prompt.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Quick Start
+See [`docs/setup-guide.md`](docs/setup-guide.md) for local commands, sample pilot accounts, and administrator provisioning.
